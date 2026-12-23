@@ -1,0 +1,14 @@
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\bin\Debug\net9.0\InterfaceGenerator.exe
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\bin\Debug\net9.0\InterfaceGenerator.deps.json
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\bin\Debug\net9.0\InterfaceGenerator.runtimeconfig.json
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\bin\Debug\net9.0\InterfaceGenerator.dll
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\bin\Debug\net9.0\InterfaceGenerator.pdb
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.AssemblyInfoInputs.cache
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.AssemblyInfo.cs
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.csproj.CoreCompileInputs.cache
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.dll
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\refint\InterfaceGenerator.dll
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.pdb
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\InterfaceGenerator.genruntimeconfig.cache
+C:\Users\terng\source\repos\InterfaceGenerator\InterfaceGenerator\obj\Debug\net9.0\ref\InterfaceGenerator.dll
